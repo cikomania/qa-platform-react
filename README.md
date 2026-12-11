@@ -3,10 +3,6 @@
 A simple question-answer platform built with React.  
 Users can ask questions in Mathematics and Physics categories and share answers.
 
-## Live Demo
-This project is deployed on Netlify:  
-👉 https://math-phy-qa-platform.netlify.app/
-
 ## Features
 
 - Add questions (Create)
@@ -15,7 +11,7 @@ This project is deployed on Netlify:
 - Delete questions (Delete)
 - Add / edit / delete answers
 - Filter questions by topic
-- LocalStorage-based persistence (no backend)
+- LocalStorage-based persistence
 
 
 ## Tech Stack
@@ -36,40 +32,37 @@ This project is deployed on Netlify:
 
 ## How to Run
 
-1. Download or Clone the Repository
-   - Click the "Code" button on the GitHub repository page and select **Download ZIP**,  
-     or clone the project using:
+1. **Download or Clone the Repository**
 
-     ```bash
-     git clone https://github.com/cikomania/qa-platform-react.git
-     ```
+   Click the "Code" button on the GitHub repository page and select **Download ZIP**, or clone the project using:
 
-2. Open the Project  
-    - Open the project folder in Visual Studio Code or any code editor of your choice.  
-    - Make sure Node.js is installed on your system.
+      ```bash
+      git clone https://github.com/cikomania/qa-platform-react.git
+      cd qa-platform-react
+      ```
 
-3. Install Dependencies and Run the Project
-   - Run the following commands in the terminal:
+3. **Install Dependencies**
 
-     ```bash
-     npm install
-     ```
+    Make sure Node.js is installed, then run:
 
-     ```bash
-     npm run dev
-     ```
+      ```bash
+      npm install
+      ```
 
-   - After running the command, open the link shown in the terminal.
-  
+5. **Start the Development Server**
+
+      ```bash
+      npm run dev
+      ```
+
+   Open the local URL displayed in your terminal to access the application.
+
 ---
 
 ## Türkçe Açıklama
 
 Bu proje React ve Vite kullanılarak geliştirilmiş basit bir soru-cevap platformudur.  
 Kullanıcılar Matematik ve Fizik kategorilerinde soru sorabilir ve cevap paylaşabilir.
-
-Proje Netlify üzerinde yayınlanmıştır:  
-👉 https://math-phy-qa-platform.netlify.app/
 
 ## Özellikler
 
@@ -79,4 +72,5 @@ Proje Netlify üzerinde yayınlanmıştır:
 - Soruları silme (Delete)
 - Sorulara cevap ekleme / düzenleme / silme
 - Konuya göre filtreleme
-- LocalStorage ile veri saklama (backend kullanılmamıştır)
+- LocalStorage ile veri saklama
+- React Router ile sayfa yönlendirme
